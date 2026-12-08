@@ -264,3 +264,7 @@ See [docs/report-node.md](docs/report-node.md).
 ## License
 
 GPL-3.0.
+
+## Resource type labels
+
+The resource-type labels in `lang/AgentResourceTypes/` are provided for the shared MissionBay component preset administration. Resource IDs, configuration and behavior remain unchanged.

@@ -777,3 +777,7 @@ ad-hoc analytics
 The older canvas and report-node paths are more permissive integrations and expose diagnostic SQL in addition to rendered/report data.
 
 No persistent reporting store is implemented by this plugin, but tool results can cross into model providers, conversation memory, tool audits, event streams, browser rendering, logs, and downstream flow processing. Those surrounding boundaries must be reviewed together with the reporting backend authorization model.
+
+### Resource type labels
+
+The plugin supplies localized labels for its agent resource types to the existing MissionBay component preset administration. This changes presentation only and adds no personal data, processing, recipients, storage or transfer.
